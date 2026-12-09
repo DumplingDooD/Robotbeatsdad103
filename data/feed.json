@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-08T17:59:27.227430+00:00",
+  "last_updated": "2026-12-09T03:36:56.404710+00:00",
   "rows": [
     {
       "Name": "InvestAnswers",
@@ -71,9 +71,9 @@
     },
     {
       "Name": "Benjamin Cowen",
-      "Video Title": "Benjamin Cowen: Investing Through the Cycles Keynote - ITC Conference 2026 (AI, Bitcoin, Macro)",
-      "Published": "2026-12-07",
-      "URL": "https://www.youtube.com/watch?v=ZOhxuPP4Hk0",
+      "Video Title": "“We didn’t have that final euphoric peak.”",
+      "Published": "2026-12-08",
+      "URL": "https://www.youtube.com/shorts/te7HLxlUhx8",
       "Summary": "Transcript unavailable.",
       "Sentiment": "🟣 Unknown",
       "KeyPoints": [],
@@ -84,13 +84,13 @@
         "levels": []
       },
       "TranscriptNote": "",
-      "VideoID": "ZOhxuPP4Hk0"
+      "VideoID": "te7HLxlUhx8"
     },
     {
       "Name": "Bitcoin Magazine",
-      "Video Title": "Community Responds to Bitcoin Core Draft for Post-Quantum Upgrade | BMTV Dec. 8, 2026",
-      "Published": "2026-12-08",
-      "URL": "https://www.youtube.com/watch?v=XtlKp0Bi8Z4",
+      "Video Title": "Jordi Visser: Quantum Fear \"Is Not Going to Be Isolated to Bitcoin\"",
+      "Published": "2026-12-09",
+      "URL": "https://www.youtube.com/shorts/gn49jBEED08",
       "Summary": "Transcript unavailable.",
       "Sentiment": "🟣 Unknown",
       "KeyPoints": [],
@@ -101,7 +101,7 @@
         "levels": []
       },
       "TranscriptNote": "",
-      "VideoID": "XtlKp0Bi8Z4"
+      "VideoID": "gn49jBEED08"
     },
     {
       "Name": "George Gammon",
