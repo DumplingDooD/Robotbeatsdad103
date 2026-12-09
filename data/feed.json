@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-09T03:36:56.404710+00:00",
+  "last_updated": "2026-12-09T20:26:34.710499+00:00",
   "rows": [
     {
       "Name": "InvestAnswers",
@@ -20,9 +20,9 @@
     },
     {
       "Name": "Coin Bureau",
-      "Video Title": "Can AI Now BREAK Bitcoin's Math?",
-      "Published": "2026-12-08",
-      "URL": "https://www.youtube.com/watch?v=IGEM3SCdpUI",
+      "Video Title": "The Jobs AI Can't Touch, According to Palantir's CEO",
+      "Published": "2026-12-09",
+      "URL": "https://www.youtube.com/watch?v=dDzawJu_u3Q",
       "Summary": "Transcript unavailable.",
       "Sentiment": "🟣 Unknown",
       "KeyPoints": [],
@@ -33,7 +33,7 @@
         "levels": []
       },
       "TranscriptNote": "",
-      "VideoID": "IGEM3SCdpUI"
+      "VideoID": "dDzawJu_u3Q"
     },
     {
       "Name": "Mark Moss",
@@ -71,9 +71,9 @@
     },
     {
       "Name": "Benjamin Cowen",
-      "Video Title": "“We didn’t have that final euphoric peak.”",
-      "Published": "2026-12-08",
-      "URL": "https://www.youtube.com/shorts/te7HLxlUhx8",
+      "Video Title": "The Macro Outlook: What Comes Next? - ITC Conference 2026",
+      "Published": "2026-12-09",
+      "URL": "https://www.youtube.com/watch?v=eJ3ujlVlI4w",
       "Summary": "Transcript unavailable.",
       "Sentiment": "🟣 Unknown",
       "KeyPoints": [],
@@ -84,13 +84,13 @@
         "levels": []
       },
       "TranscriptNote": "",
-      "VideoID": "te7HLxlUhx8"
+      "VideoID": "eJ3ujlVlI4w"
     },
     {
       "Name": "Bitcoin Magazine",
-      "Video Title": "Jordi Visser: Quantum Fear \"Is Not Going to Be Isolated to Bitcoin\"",
+      "Video Title": "Bitcoin is “The Terminator” — Next Stop $1.5 Million | Nakamoto CEO David Bailey",
       "Published": "2026-12-09",
-      "URL": "https://www.youtube.com/shorts/gn49jBEED08",
+      "URL": "https://www.youtube.com/watch?v=Po0shhx_yo4",
       "Summary": "Transcript unavailable.",
       "Sentiment": "🟣 Unknown",
       "KeyPoints": [],
@@ -101,7 +101,7 @@
         "levels": []
       },
       "TranscriptNote": "",
-      "VideoID": "gn49jBEED08"
+      "VideoID": "Po0shhx_yo4"
     },
     {
       "Name": "George Gammon",
