@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-12T05:38:21.928571+00:00",
+  "last_updated": "2026-12-12T21:55:03.416764+00:00",
   "rows": [
     {
       "Name": "InvestAnswers",
@@ -20,9 +20,9 @@
     },
     {
       "Name": "Coin Bureau",
-      "Video Title": "Can AI Break Bitcoin's Math?",
-      "Published": "2026-12-11",
-      "URL": "https://www.youtube.com/shorts/uzCKfJOjRZU",
+      "Video Title": "What Kept Ethereum Alive?",
+      "Published": "2026-12-12",
+      "URL": "https://www.youtube.com/shorts/Teo6cHoe7Vk",
       "Summary": "Transcript unavailable.",
       "Sentiment": "🟣 Unknown",
       "KeyPoints": [],
@@ -33,64 +33,13 @@
         "levels": []
       },
       "TranscriptNote": "",
-      "VideoID": "uzCKfJOjRZU"
+      "VideoID": "Teo6cHoe7Vk"
     },
     {
       "Name": "Mark Moss",
-      "Video Title": "Unavailable",
-      "Published": "",
-      "URL": "",
-      "Summary": "Error: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UC9ZM3N0ybRtp44-WLqsW3iQ",
-      "Sentiment": "🟣 Unknown",
-      "KeyPoints": [],
-      "Entities": {
-        "tickers": [],
-        "macro": [],
-        "actions": [],
-        "levels": []
-      },
-      "TranscriptNote": "",
-      "VideoID": null
-    },
-    {
-      "Name": "CTO Larsson",
-      "Video Title": "Unavailable",
-      "Published": "",
-      "URL": "",
-      "Summary": "Error: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCFU-BE5HRJoudqIz1VDKlhQ",
-      "Sentiment": "🟣 Unknown",
-      "KeyPoints": [],
-      "Entities": {
-        "tickers": [],
-        "macro": [],
-        "actions": [],
-        "levels": []
-      },
-      "TranscriptNote": "",
-      "VideoID": null
-    },
-    {
-      "Name": "Benjamin Cowen",
-      "Video Title": "Unavailable",
-      "Published": "",
-      "URL": "",
-      "Summary": "Error: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCRvqjQPSeaWn-uEx-w0XOIg",
-      "Sentiment": "🟣 Unknown",
-      "KeyPoints": [],
-      "Entities": {
-        "tickers": [],
-        "macro": [],
-        "actions": [],
-        "levels": []
-      },
-      "TranscriptNote": "",
-      "VideoID": null
-    },
-    {
-      "Name": "Bitcoin Magazine",
-      "Video Title": "BTC Faces Record 10th Straight Down Week, Devs Accelerate Post-Quantum Proposal | BMTV Dec. 11, 2026",
-      "Published": "2026-12-12",
-      "URL": "https://www.youtube.com/watch?v=apuM9RpMkSo",
+      "Video Title": "I Told 150,000 People to Borrow Against Bitcoin. Here's What's Next",
+      "Published": "2026-12-10",
+      "URL": "https://www.youtube.com/watch?v=dNgCEH77quw",
       "Summary": "Transcript unavailable.",
       "Sentiment": "🟣 Unknown",
       "KeyPoints": [],
@@ -101,14 +50,65 @@
         "levels": []
       },
       "TranscriptNote": "",
-      "VideoID": "apuM9RpMkSo"
+      "VideoID": "dNgCEH77quw"
+    },
+    {
+      "Name": "CTO Larsson",
+      "Video Title": "THIS TIME IS DIFFERENT",
+      "Published": "2026-12-07",
+      "URL": "https://www.youtube.com/watch?v=Igc_nnZ-oR4",
+      "Summary": "Transcript unavailable.",
+      "Sentiment": "🟣 Unknown",
+      "KeyPoints": [],
+      "Entities": {
+        "tickers": [],
+        "macro": [],
+        "actions": [],
+        "levels": []
+      },
+      "TranscriptNote": "",
+      "VideoID": "Igc_nnZ-oR4"
+    },
+    {
+      "Name": "Benjamin Cowen",
+      "Video Title": "“It is what it is.”",
+      "Published": "2026-12-12",
+      "URL": "https://www.youtube.com/shorts/v2Jy621Ay1Q",
+      "Summary": "Transcript unavailable.",
+      "Sentiment": "🟣 Unknown",
+      "KeyPoints": [],
+      "Entities": {
+        "tickers": [],
+        "macro": [],
+        "actions": [],
+        "levels": []
+      },
+      "TranscriptNote": "",
+      "VideoID": "v2Jy621Ay1Q"
+    },
+    {
+      "Name": "Bitcoin Magazine",
+      "Video Title": "Jack Mallers: Bitcoin Will Turn the Quantum Threat Into an Opportunity",
+      "Published": "2026-12-12",
+      "URL": "https://www.youtube.com/shorts/wASy1KWLuUc",
+      "Summary": "Transcript unavailable.",
+      "Sentiment": "🟣 Unknown",
+      "KeyPoints": [],
+      "Entities": {
+        "tickers": [],
+        "macro": [],
+        "actions": [],
+        "levels": []
+      },
+      "TranscriptNote": "",
+      "VideoID": "wASy1KWLuUc"
     },
     {
       "Name": "George Gammon",
-      "Video Title": "Unavailable",
-      "Published": "",
-      "URL": "",
-      "Summary": "Error: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCpvyOqtEc86X8w8_Se0t4-w",
+      "Video Title": "New Intel Reveals Nvidia Could Be Next...Here's Why",
+      "Published": "2026-12-11",
+      "URL": "https://www.youtube.com/watch?v=zVEtBHHrceA",
+      "Summary": "Transcript unavailable.",
       "Sentiment": "🟣 Unknown",
       "KeyPoints": [],
       "Entities": {
@@ -118,14 +118,14 @@
         "levels": []
       },
       "TranscriptNote": "",
-      "VideoID": null
+      "VideoID": "zVEtBHHrceA"
     },
     {
       "Name": "ArkInvest",
-      "Video Title": "Unavailable",
-      "Published": "",
-      "URL": "",
-      "Summary": "Error: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCK-zlnUfoDHzUwXcbddtnkg",
+      "Video Title": "Cathie Wood Questions The Inflation Numbers",
+      "Published": "2026-12-12",
+      "URL": "https://www.youtube.com/shorts/yaMUotGY5PQ",
+      "Summary": "Transcript unavailable.",
       "Sentiment": "🟣 Unknown",
       "KeyPoints": [],
       "Entities": {
@@ -135,7 +135,7 @@
         "levels": []
       },
       "TranscriptNote": "",
-      "VideoID": null
+      "VideoID": "yaMUotGY5PQ"
     }
   ]
 }
