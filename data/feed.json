@@ -1,11 +1,11 @@
 {
-  "last_updated": "2026-12-13T12:55:19.888681+00:00",
+  "last_updated": "2026-12-14T07:35:36.784239+00:00",
   "rows": [
     {
       "Name": "InvestAnswers",
-      "Video Title": "AI Financial Darwinism 🦈 Cash-Rich Giants vs. Debt-Ridden Guppies",
-      "Published": "2026-12-11",
-      "URL": "https://www.youtube.com/watch?v=oVRe4RpO5XQ",
+      "Video Title": "💰 The Wealth Machine: BTC, AI, UBI and Power of Compounding",
+      "Published": "2026-12-13",
+      "URL": "https://www.youtube.com/watch?v=egm1HsAyIXc",
       "Summary": "Transcript unavailable.",
       "Sentiment": "🟣 Unknown",
       "KeyPoints": [],
@@ -16,14 +16,14 @@
         "levels": []
       },
       "TranscriptNote": "",
-      "VideoID": "oVRe4RpO5XQ"
+      "VideoID": "egm1HsAyIXc"
     },
     {
       "Name": "Coin Bureau",
-      "Video Title": "What Kept Ethereum Alive?",
-      "Published": "2026-12-12",
-      "URL": "https://www.youtube.com/shorts/Teo6cHoe7Vk",
-      "Summary": "Transcript unavailable.",
+      "Video Title": "Unavailable",
+      "Published": "",
+      "URL": "",
+      "Summary": "Error: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCqK_GSMbpiV8spgD3ZGloSw",
       "Sentiment": "🟣 Unknown",
       "KeyPoints": [],
       "Entities": {
@@ -33,7 +33,7 @@
         "levels": []
       },
       "TranscriptNote": "",
-      "VideoID": "Teo6cHoe7Vk"
+      "VideoID": null
     },
     {
       "Name": "Mark Moss",
@@ -71,9 +71,9 @@
     },
     {
       "Name": "Benjamin Cowen",
-      "Video Title": "“Something we talk about next year.”",
-      "Published": "2026-12-12",
-      "URL": "https://www.youtube.com/shorts/BgIZGStJ6CU",
+      "Video Title": "“Building a better internet for everyone.”",
+      "Published": "2026-12-14",
+      "URL": "https://www.youtube.com/shorts/zDHVOna-ER0",
       "Summary": "Transcript unavailable.",
       "Sentiment": "🟣 Unknown",
       "KeyPoints": [],
@@ -84,14 +84,14 @@
         "levels": []
       },
       "TranscriptNote": "",
-      "VideoID": "BgIZGStJ6CU"
+      "VideoID": "zDHVOna-ER0"
     },
     {
       "Name": "Bitcoin Magazine",
-      "Video Title": "Jack Mallers: Bitcoin Will Turn the Quantum Threat Into an Opportunity",
-      "Published": "2026-12-12",
-      "URL": "https://www.youtube.com/shorts/wASy1KWLuUc",
-      "Summary": "Transcript unavailable.",
+      "Video Title": "Unavailable",
+      "Published": "",
+      "URL": "",
+      "Summary": "Error: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCtOV5M-T3GcsJAq8QKaf0lg",
       "Sentiment": "🟣 Unknown",
       "KeyPoints": [],
       "Entities": {
@@ -101,7 +101,7 @@
         "levels": []
       },
       "TranscriptNote": "",
-      "VideoID": "wASy1KWLuUc"
+      "VideoID": null
     },
     {
       "Name": "George Gammon",
@@ -122,10 +122,10 @@
     },
     {
       "Name": "ArkInvest",
-      "Video Title": "Cathie Wood Questions The Inflation Numbers",
-      "Published": "2026-12-12",
-      "URL": "https://www.youtube.com/shorts/yaMUotGY5PQ",
-      "Summary": "Transcript unavailable.",
+      "Video Title": "Unavailable",
+      "Published": "",
+      "URL": "",
+      "Summary": "Error: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCK-zlnUfoDHzUwXcbddtnkg",
       "Sentiment": "🟣 Unknown",
       "KeyPoints": [],
       "Entities": {
@@ -135,7 +135,7 @@
         "levels": []
       },
       "TranscriptNote": "",
-      "VideoID": "yaMUotGY5PQ"
+      "VideoID": null
     }
   ]
 }
