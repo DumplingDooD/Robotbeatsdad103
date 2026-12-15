@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-14T07:35:36.784239+00:00",
+  "last_updated": "2026-12-15T09:55:02.869760+00:00",
   "rows": [
     {
       "Name": "InvestAnswers",
@@ -20,10 +20,10 @@
     },
     {
       "Name": "Coin Bureau",
-      "Video Title": "Unavailable",
-      "Published": "",
-      "URL": "",
-      "Summary": "Error: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCqK_GSMbpiV8spgD3ZGloSw",
+      "Video Title": "Visa’s Secret AI Wallet Lets Agents EARN Money",
+      "Published": "2026-12-14",
+      "URL": "https://www.youtube.com/shorts/Kp9YYyu4leQ",
+      "Summary": "Transcript unavailable.",
       "Sentiment": "🟣 Unknown",
       "KeyPoints": [],
       "Entities": {
@@ -33,7 +33,7 @@
         "levels": []
       },
       "TranscriptNote": "",
-      "VideoID": null
+      "VideoID": "Kp9YYyu4leQ"
     },
     {
       "Name": "Mark Moss",
@@ -71,9 +71,9 @@
     },
     {
       "Name": "Benjamin Cowen",
-      "Video Title": "“Building a better internet for everyone.”",
+      "Video Title": "“The three generational trades.”",
       "Published": "2026-12-14",
-      "URL": "https://www.youtube.com/shorts/zDHVOna-ER0",
+      "URL": "https://www.youtube.com/shorts/L9k8o2hECjw",
       "Summary": "Transcript unavailable.",
       "Sentiment": "🟣 Unknown",
       "KeyPoints": [],
@@ -84,14 +84,14 @@
         "levels": []
       },
       "TranscriptNote": "",
-      "VideoID": "zDHVOna-ER0"
+      "VideoID": "L9k8o2hECjw"
     },
     {
       "Name": "Bitcoin Magazine",
-      "Video Title": "Unavailable",
-      "Published": "",
-      "URL": "",
-      "Summary": "Error: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCtOV5M-T3GcsJAq8QKaf0lg",
+      "Video Title": "Bitcoin's Post-Quantum Race Heats Up As Developers Release Agent Swarm | BMTV Dec. 14, 2026",
+      "Published": "2026-12-15",
+      "URL": "https://www.youtube.com/watch?v=LPYfzXkmw3M",
+      "Summary": "Transcript unavailable.",
       "Sentiment": "🟣 Unknown",
       "KeyPoints": [],
       "Entities": {
@@ -101,7 +101,7 @@
         "levels": []
       },
       "TranscriptNote": "",
-      "VideoID": null
+      "VideoID": "LPYfzXkmw3M"
     },
     {
       "Name": "George Gammon",
@@ -122,10 +122,10 @@
     },
     {
       "Name": "ArkInvest",
-      "Video Title": "Unavailable",
-      "Published": "",
-      "URL": "",
-      "Summary": "Error: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCK-zlnUfoDHzUwXcbddtnkg",
+      "Video Title": "Cathie Wood Questions The Inflation Numbers",
+      "Published": "2026-12-12",
+      "URL": "https://www.youtube.com/shorts/yaMUotGY5PQ",
+      "Summary": "Transcript unavailable.",
       "Sentiment": "🟣 Unknown",
       "KeyPoints": [],
       "Entities": {
@@ -135,7 +135,7 @@
         "levels": []
       },
       "TranscriptNote": "",
-      "VideoID": null
+      "VideoID": "yaMUotGY5PQ"
     }
   ]
 }
