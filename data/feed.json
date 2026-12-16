@@ -1,11 +1,11 @@
 {
-  "last_updated": "2026-12-16T16:58:00.996153+00:00",
+  "last_updated": "2026-12-16T23:55:06.494299+00:00",
   "rows": [
     {
       "Name": "InvestAnswers",
-      "Video Title": "🔥 Is Crypto Cooked! 5 Reasons It Is Crashing & What Could Turn It Around",
-      "Published": "2026-12-15",
-      "URL": "https://www.youtube.com/watch?v=dHwJnXI_t80",
+      "Video Title": "🚨 Was 2026 Lost? How to Play the 2027 AI Trade!",
+      "Published": "2026-12-16",
+      "URL": "https://www.youtube.com/watch?v=Xug-AIBllow",
       "Summary": "Transcript unavailable.",
       "Sentiment": "🟣 Unknown",
       "KeyPoints": [],
@@ -16,13 +16,13 @@
         "levels": []
       },
       "TranscriptNote": "",
-      "VideoID": "dHwJnXI_t80"
+      "VideoID": "Xug-AIBllow"
     },
     {
       "Name": "Coin Bureau",
-      "Video Title": "Should Satoshi's Bitcoin Be Frozen?",
+      "Video Title": "How does AI pay for things?",
       "Published": "2026-12-16",
-      "URL": "https://www.youtube.com/watch?v=3MYkncyNQbk",
+      "URL": "https://www.youtube.com/shorts/KuVxQ9GlZeE",
       "Summary": "Transcript unavailable.",
       "Sentiment": "🟣 Unknown",
       "KeyPoints": [],
@@ -33,7 +33,7 @@
         "levels": []
       },
       "TranscriptNote": "",
-      "VideoID": "3MYkncyNQbk"
+      "VideoID": "KuVxQ9GlZeE"
     },
     {
       "Name": "Mark Moss",
@@ -88,9 +88,9 @@
     },
     {
       "Name": "Bitcoin Magazine",
-      "Video Title": "Fed Has Markets on Knife's Edge, BTC Tests $43K | BMTV Dec. 16, 2026",
+      "Video Title": "Alex Thorn: “People Will Be Shocked” at Speed of Bitcoin’s Post-Quantum Upgrade",
       "Published": "2026-12-16",
-      "URL": "https://www.youtube.com/watch?v=8lWlkPp4Go8",
+      "URL": "https://www.youtube.com/watch?v=FhEay3yR03s",
       "Summary": "Transcript unavailable.",
       "Sentiment": "🟣 Unknown",
       "KeyPoints": [],
@@ -101,7 +101,7 @@
         "levels": []
       },
       "TranscriptNote": "",
-      "VideoID": "8lWlkPp4Go8"
+      "VideoID": "FhEay3yR03s"
     },
     {
       "Name": "George Gammon",
@@ -122,9 +122,9 @@
     },
     {
       "Name": "ArkInvest",
-      "Video Title": "Cathie Wood: This Could Affect Not Only China But The Rest Of The World",
-      "Published": "2026-12-15",
-      "URL": "https://www.youtube.com/shorts/yflZ29CqSXQ",
+      "Video Title": "The C-Suite Vs. The Employees | The Brainstorm 162",
+      "Published": "2026-12-16",
+      "URL": "https://www.youtube.com/watch?v=x76YDSGtDhk",
       "Summary": "Transcript unavailable.",
       "Sentiment": "🟣 Unknown",
       "KeyPoints": [],
@@ -135,7 +135,7 @@
         "levels": []
       },
       "TranscriptNote": "",
-      "VideoID": "yflZ29CqSXQ"
+      "VideoID": "x76YDSGtDhk"
     }
   ]
 }
