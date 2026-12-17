@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-17T05:28:23.164156+00:00",
+  "last_updated": "2026-12-17T12:45:03.089726+00:00",
   "rows": [
     {
       "Name": "InvestAnswers",
@@ -122,9 +122,9 @@
     },
     {
       "Name": "ArkInvest",
-      "Video Title": "The C-Suite Vs. The Employees | The Brainstorm 162",
-      "Published": "2026-12-16",
-      "URL": "https://www.youtube.com/watch?v=x76YDSGtDhk",
+      "Video Title": "Bitcoin's Proposed Post-Quantum Upgrade",
+      "Published": "2026-12-17",
+      "URL": "https://www.youtube.com/watch?v=ZwdeaYTJgGE",
       "Summary": "Transcript unavailable.",
       "Sentiment": "🟣 Unknown",
       "KeyPoints": [],
@@ -135,7 +135,7 @@
         "levels": []
       },
       "TranscriptNote": "",
-      "VideoID": "x76YDSGtDhk"
+      "VideoID": "ZwdeaYTJgGE"
     }
   ]
 }
