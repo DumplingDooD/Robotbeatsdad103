@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-16T23:55:06.494299+00:00",
+  "last_updated": "2026-12-17T05:28:23.164156+00:00",
   "rows": [
     {
       "Name": "InvestAnswers",
@@ -71,9 +71,9 @@
     },
     {
       "Name": "Benjamin Cowen",
-      "Video Title": "Preparing for the Next Major Collapse - ITC Conference 2026",
-      "Published": "2026-12-16",
-      "URL": "https://www.youtube.com/watch?v=3dueKjG3bXo",
+      "Video Title": "“What’s happening is normal.”",
+      "Published": "2026-12-17",
+      "URL": "https://www.youtube.com/shorts/Sd6pFoy4UQc",
       "Summary": "Transcript unavailable.",
       "Sentiment": "🟣 Unknown",
       "KeyPoints": [],
@@ -84,13 +84,13 @@
         "levels": []
       },
       "TranscriptNote": "",
-      "VideoID": "3dueKjG3bXo"
+      "VideoID": "Sd6pFoy4UQc"
     },
     {
       "Name": "Bitcoin Magazine",
-      "Video Title": "Alex Thorn: “People Will Be Shocked” at Speed of Bitcoin’s Post-Quantum Upgrade",
-      "Published": "2026-12-16",
-      "URL": "https://www.youtube.com/watch?v=FhEay3yR03s",
+      "Video Title": "Fed Has Markets on Knife's Edge, BTC Tests $43K | BMTV Dec. 16, 2026",
+      "Published": "2026-12-17",
+      "URL": "https://www.youtube.com/watch?v=8lWlkPp4Go8",
       "Summary": "Transcript unavailable.",
       "Sentiment": "🟣 Unknown",
       "KeyPoints": [],
@@ -101,13 +101,13 @@
         "levels": []
       },
       "TranscriptNote": "",
-      "VideoID": "FhEay3yR03s"
+      "VideoID": "8lWlkPp4Go8"
     },
     {
       "Name": "George Gammon",
-      "Video Title": "New Intel Reveals Nvidia Could Be Next...Here's Why",
-      "Published": "2026-12-11",
-      "URL": "https://www.youtube.com/watch?v=zVEtBHHrceA",
+      "Video Title": "It's Official...A Housing Market Crash Just Started (Here's Why)",
+      "Published": "2026-12-17",
+      "URL": "https://www.youtube.com/watch?v=bHowSPxkmPE",
       "Summary": "Transcript unavailable.",
       "Sentiment": "🟣 Unknown",
       "KeyPoints": [],
@@ -118,7 +118,7 @@
         "levels": []
       },
       "TranscriptNote": "",
-      "VideoID": "zVEtBHHrceA"
+      "VideoID": "bHowSPxkmPE"
     },
     {
       "Name": "ArkInvest",
