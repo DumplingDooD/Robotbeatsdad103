@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-17T21:56:21.250555+00:00",
+  "last_updated": "2026-12-18T04:53:21.287152+00:00",
   "rows": [
     {
       "Name": "InvestAnswers",
@@ -71,9 +71,9 @@
     },
     {
       "Name": "Benjamin Cowen",
-      "Video Title": "Randi Hipper: Money For A New Generation - ITC Conference 2026",
-      "Published": "2026-12-17",
-      "URL": "https://www.youtube.com/watch?v=ztH9dYneQUc",
+      "Video Title": "James Check: Rethinking Bear Markets - ITC Conference 2026",
+      "Published": "2026-12-18",
+      "URL": "https://www.youtube.com/watch?v=z2m14KL9KEk",
       "Summary": "Transcript unavailable.",
       "Sentiment": "🟣 Unknown",
       "KeyPoints": [],
@@ -84,13 +84,13 @@
         "levels": []
       },
       "TranscriptNote": "",
-      "VideoID": "ztH9dYneQUc"
+      "VideoID": "z2m14KL9KEk"
     },
     {
       "Name": "Bitcoin Magazine",
-      "Video Title": "Bitcoin Back Above $45K as Whales Scoop Up 46,000 BTC",
-      "Published": "2026-12-17",
-      "URL": "https://www.youtube.com/shorts/kZsRozfGOcM",
+      "Video Title": "The Quantum Sell-Off Was a Silver Lining for Bitcoin",
+      "Published": "2026-12-18",
+      "URL": "https://www.youtube.com/shorts/kdtEg9XijWE",
       "Summary": "Transcript unavailable.",
       "Sentiment": "🟣 Unknown",
       "KeyPoints": [],
@@ -101,7 +101,7 @@
         "levels": []
       },
       "TranscriptNote": "",
-      "VideoID": "kZsRozfGOcM"
+      "VideoID": "kdtEg9XijWE"
     },
     {
       "Name": "George Gammon",
