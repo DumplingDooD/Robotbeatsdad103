@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-19T11:46:37.942435+00:00",
+  "last_updated": "2026-12-19T16:51:09.890724+00:00",
   "rows": [
     {
       "Name": "InvestAnswers",
@@ -20,9 +20,9 @@
     },
     {
       "Name": "Coin Bureau",
-      "Video Title": "Why is Bitcoin falling toward $44,000?",
-      "Published": "2026-12-18",
-      "URL": "https://www.youtube.com/shorts/brNa05mRJnM",
+      "Video Title": "Wall Street is KILLING Crypto's Biggest Advantage",
+      "Published": "2026-12-19",
+      "URL": "https://www.youtube.com/watch?v=i2dYqbJi2-g",
       "Summary": "Transcript unavailable.",
       "Sentiment": "🟣 Unknown",
       "KeyPoints": [],
@@ -33,13 +33,13 @@
         "levels": []
       },
       "TranscriptNote": "",
-      "VideoID": "brNa05mRJnM"
+      "VideoID": "i2dYqbJi2-g"
     },
     {
       "Name": "Mark Moss",
-      "Video Title": "What Happens If You Miss the 10 Best Days?",
-      "Published": "2026-12-18",
-      "URL": "https://www.youtube.com/shorts/-Eq-vkyZDnc",
+      "Video Title": "In March 2020, Who Was Buying the Crash?",
+      "Published": "2026-12-19",
+      "URL": "https://www.youtube.com/shorts/OGmpMQIljo0",
       "Summary": "Transcript unavailable.",
       "Sentiment": "🟣 Unknown",
       "KeyPoints": [],
@@ -50,7 +50,7 @@
         "levels": []
       },
       "TranscriptNote": "",
-      "VideoID": "-Eq-vkyZDnc"
+      "VideoID": "OGmpMQIljo0"
     },
     {
       "Name": "CTO Larsson",
@@ -71,9 +71,9 @@
     },
     {
       "Name": "Benjamin Cowen",
-      "Video Title": "Conviction vs. Flexibility: Investing Through Uncertainty - ITC Conference 2026",
-      "Published": "2026-12-18",
-      "URL": "https://www.youtube.com/watch?v=5-kLRt4sy80",
+      "Video Title": "Michael Saylor: Closing Keynote - ITC Conference 2026",
+      "Published": "2026-12-19",
+      "URL": "https://www.youtube.com/watch?v=aILbj3WupEo",
       "Summary": "Transcript unavailable.",
       "Sentiment": "🟣 Unknown",
       "KeyPoints": [],
@@ -84,13 +84,13 @@
         "levels": []
       },
       "TranscriptNote": "",
-      "VideoID": "5-kLRt4sy80"
+      "VideoID": "aILbj3WupEo"
     },
     {
       "Name": "Bitcoin Magazine",
-      "Video Title": "Bitcoin Developers Release \"Waystone\" Post-Quantum Proposal | BMTV Dec. 18, 2026",
+      "Video Title": "Playing the Fed Pivot: Bitcoin Will BEAT Real Estate | Leon Wankum",
       "Published": "2026-12-19",
-      "URL": "https://www.youtube.com/watch?v=_5t1Eo7OcQ8",
+      "URL": "https://www.youtube.com/watch?v=0AGERAchdtE",
       "Summary": "Transcript unavailable.",
       "Sentiment": "🟣 Unknown",
       "KeyPoints": [],
@@ -101,7 +101,7 @@
         "levels": []
       },
       "TranscriptNote": "",
-      "VideoID": "_5t1Eo7OcQ8"
+      "VideoID": "0AGERAchdtE"
     },
     {
       "Name": "George Gammon",
