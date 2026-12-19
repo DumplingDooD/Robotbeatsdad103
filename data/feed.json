@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-18T21:47:36.708533+00:00",
+  "last_updated": "2026-12-19T04:45:02.841547+00:00",
   "rows": [
     {
       "Name": "InvestAnswers",
@@ -71,9 +71,9 @@
     },
     {
       "Name": "Benjamin Cowen",
-      "Video Title": "Mark Yusko: The Three M’s of Macro: Money, Markets & Mayhem - ITC Conference 2026",
+      "Video Title": "Conviction vs. Flexibility: Investing Through Uncertainty - ITC Conference 2026",
       "Published": "2026-12-18",
-      "URL": "https://www.youtube.com/watch?v=zihquczEXAY",
+      "URL": "https://www.youtube.com/watch?v=5-kLRt4sy80",
       "Summary": "Transcript unavailable.",
       "Sentiment": "🟣 Unknown",
       "KeyPoints": [],
@@ -84,13 +84,13 @@
         "levels": []
       },
       "TranscriptNote": "",
-      "VideoID": "zihquczEXAY"
+      "VideoID": "5-kLRt4sy80"
     },
     {
       "Name": "Bitcoin Magazine",
-      "Video Title": "Marty Bent: The Real Endgame Behind the AI and Quantum Panic",
-      "Published": "2026-12-18",
-      "URL": "https://www.youtube.com/watch?v=192E5RG-slE",
+      "Video Title": "Bitcoin Developers Release \"Waystone\" Post-Quantum Proposal | BMTV Dec. 18, 2026",
+      "Published": "2026-12-19",
+      "URL": "https://www.youtube.com/watch?v=_5t1Eo7OcQ8",
       "Summary": "Transcript unavailable.",
       "Sentiment": "🟣 Unknown",
       "KeyPoints": [],
@@ -101,7 +101,7 @@
         "levels": []
       },
       "TranscriptNote": "",
-      "VideoID": "192E5RG-slE"
+      "VideoID": "_5t1Eo7OcQ8"
     },
     {
       "Name": "George Gammon",
