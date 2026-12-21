@@ -1,12 +1,12 @@
 {
-  "last_updated": "2026-12-20T21:23:01.999133+00:00",
+  "last_updated": "2026-12-21T04:59:24.827674+00:00",
   "rows": [
     {
       "Name": "InvestAnswers",
-      "Video Title": "🚀 Time to Rotate? SPCX vs SOL, BTC's Broken Cycle & $33B NVDA Oppty",
-      "Published": "2026-12-20",
-      "URL": "https://www.youtube.com/watch?v=DRSCZYrJmwU",
-      "Summary": "Transcript unavailable.",
+      "Video Title": "Unavailable",
+      "Published": "",
+      "URL": "",
+      "Summary": "Error: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UClgJyzwGs-GyaNxUHcLZrkg",
       "Sentiment": "🟣 Unknown",
       "KeyPoints": [],
       "Entities": {
@@ -16,14 +16,14 @@
         "levels": []
       },
       "TranscriptNote": "",
-      "VideoID": "DRSCZYrJmwU"
+      "VideoID": null
     },
     {
       "Name": "Coin Bureau",
-      "Video Title": "Why is Ethereum warning Tornado Cash users to withdraw?",
-      "Published": "2026-12-20",
-      "URL": "https://www.youtube.com/shorts/fkDeDBGpbnA",
-      "Summary": "Transcript unavailable.",
+      "Video Title": "Unavailable",
+      "Published": "",
+      "URL": "",
+      "Summary": "Error: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCqK_GSMbpiV8spgD3ZGloSw",
       "Sentiment": "🟣 Unknown",
       "KeyPoints": [],
       "Entities": {
@@ -33,14 +33,14 @@
         "levels": []
       },
       "TranscriptNote": "",
-      "VideoID": "fkDeDBGpbnA"
+      "VideoID": null
     },
     {
       "Name": "Mark Moss",
-      "Video Title": "Did the S&P 500 Really Beat Real Estate Since 1995?",
-      "Published": "2026-12-20",
-      "URL": "https://www.youtube.com/shorts/VfGWtjerKlc",
-      "Summary": "Transcript unavailable.",
+      "Video Title": "Unavailable",
+      "Published": "",
+      "URL": "",
+      "Summary": "Error: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UC9ZM3N0ybRtp44-WLqsW3iQ",
       "Sentiment": "🟣 Unknown",
       "KeyPoints": [],
       "Entities": {
@@ -50,7 +50,7 @@
         "levels": []
       },
       "TranscriptNote": "",
-      "VideoID": "VfGWtjerKlc"
+      "VideoID": null
     },
     {
       "Name": "CTO Larsson",
@@ -71,9 +71,9 @@
     },
     {
       "Name": "Benjamin Cowen",
-      "Video Title": "Michael Saylor × Benjamin Cowen: Closing 1-on-1 - ITC Conference 2026",
-      "Published": "2026-12-20",
-      "URL": "https://www.youtube.com/watch?v=N9aNyK85_mA",
+      "Video Title": "DXY Faces Resistance",
+      "Published": "2026-12-21",
+      "URL": "https://www.youtube.com/watch?v=M8SuPxnk5Cw",
       "Summary": "Transcript unavailable.",
       "Sentiment": "🟣 Unknown",
       "KeyPoints": [],
@@ -84,14 +84,14 @@
         "levels": []
       },
       "TranscriptNote": "",
-      "VideoID": "N9aNyK85_mA"
+      "VideoID": "M8SuPxnk5Cw"
     },
     {
       "Name": "Bitcoin Magazine",
-      "Video Title": "Ariel Deschapell: Bitcoin Stands Apart as Banks Face AI Hacking Onslaught",
-      "Published": "2026-12-20",
-      "URL": "https://www.youtube.com/watch?v=h9JMRnkdMD4",
-      "Summary": "Transcript unavailable.",
+      "Video Title": "Unavailable",
+      "Published": "",
+      "URL": "",
+      "Summary": "Error: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCtOV5M-T3GcsJAq8QKaf0lg",
       "Sentiment": "🟣 Unknown",
       "KeyPoints": [],
       "Entities": {
@@ -101,14 +101,14 @@
         "levels": []
       },
       "TranscriptNote": "",
-      "VideoID": "h9JMRnkdMD4"
+      "VideoID": null
     },
     {
       "Name": "George Gammon",
-      "Video Title": "It's Official...A Housing Market Crash Just Started (Here's Why)",
-      "Published": "2026-12-17",
-      "URL": "https://www.youtube.com/watch?v=bHowSPxkmPE",
-      "Summary": "Transcript unavailable.",
+      "Video Title": "Unavailable",
+      "Published": "",
+      "URL": "",
+      "Summary": "Error: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCpvyOqtEc86X8w8_Se0t4-w",
       "Sentiment": "🟣 Unknown",
       "KeyPoints": [],
       "Entities": {
@@ -118,14 +118,14 @@
         "levels": []
       },
       "TranscriptNote": "",
-      "VideoID": "bHowSPxkmPE"
+      "VideoID": null
     },
     {
       "Name": "ArkInvest",
-      "Video Title": "Can Data Centers Win Over Local Communities? Here's What Cathie Wood Thinks",
-      "Published": "2026-12-18",
-      "URL": "https://www.youtube.com/shorts/8jiM2bxI1kU",
-      "Summary": "Transcript unavailable.",
+      "Video Title": "Unavailable",
+      "Published": "",
+      "URL": "",
+      "Summary": "Error: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCK-zlnUfoDHzUwXcbddtnkg",
       "Sentiment": "🟣 Unknown",
       "KeyPoints": [],
       "Entities": {
@@ -135,7 +135,7 @@
         "levels": []
       },
       "TranscriptNote": "",
-      "VideoID": "8jiM2bxI1kU"
+      "VideoID": null
     }
   ]
 }
