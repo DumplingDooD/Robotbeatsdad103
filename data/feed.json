@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-21T14:47:29.490031+00:00",
+  "last_updated": "2026-12-22T00:18:40.231302+00:00",
   "rows": [
     {
       "Name": "InvestAnswers",
@@ -20,9 +20,9 @@
     },
     {
       "Name": "Coin Bureau",
-      "Video Title": "Why is Ethereum warning Tornado Cash users to withdraw?",
-      "Published": "2026-12-20",
-      "URL": "https://www.youtube.com/shorts/fkDeDBGpbnA",
+      "Video Title": "The Insane Evolution of Ethereum",
+      "Published": "2026-12-21",
+      "URL": "https://www.youtube.com/shorts/EmUovb7yCfU",
       "Summary": "Transcript unavailable.",
       "Sentiment": "🟣 Unknown",
       "KeyPoints": [],
@@ -33,13 +33,13 @@
         "levels": []
       },
       "TranscriptNote": "",
-      "VideoID": "fkDeDBGpbnA"
+      "VideoID": "EmUovb7yCfU"
     },
     {
       "Name": "Mark Moss",
-      "Video Title": "What Happens to $1 Doubled 20 Times With Taxes?",
-      "Published": "2026-12-20",
-      "URL": "https://www.youtube.com/shorts/otJuFovFuNM",
+      "Video Title": "Is the Equity in Your Property Earning Anything?",
+      "Published": "2026-12-21",
+      "URL": "https://www.youtube.com/shorts/4J4R1mMFbN8",
       "Summary": "Transcript unavailable.",
       "Sentiment": "🟣 Unknown",
       "KeyPoints": [],
@@ -50,7 +50,7 @@
         "levels": []
       },
       "TranscriptNote": "",
-      "VideoID": "otJuFovFuNM"
+      "VideoID": "4J4R1mMFbN8"
     },
     {
       "Name": "CTO Larsson",
@@ -71,9 +71,9 @@
     },
     {
       "Name": "Benjamin Cowen",
-      "Video Title": "“It‘s all very similar.”",
+      "Video Title": "IntoTheCryptoVerse.com use code: “HOLIDAY”",
       "Published": "2026-12-21",
-      "URL": "https://www.youtube.com/shorts/__wW99J2KYE",
+      "URL": "https://www.youtube.com/shorts/ccId9oMarBU",
       "Summary": "Transcript unavailable.",
       "Sentiment": "🟣 Unknown",
       "KeyPoints": [],
@@ -84,13 +84,13 @@
         "levels": []
       },
       "TranscriptNote": "",
-      "VideoID": "__wW99J2KYE"
+      "VideoID": "ccId9oMarBU"
     },
     {
       "Name": "Bitcoin Magazine",
-      "Video Title": "Ariel Deschapell: Bitcoin Stands Apart as Banks Face AI Hacking Onslaught",
-      "Published": "2026-12-20",
-      "URL": "https://www.youtube.com/watch?v=h9JMRnkdMD4",
+      "Video Title": "Former Bitcoin Core Dev Responds to Google’s Cryptography Warning",
+      "Published": "2026-12-21",
+      "URL": "https://www.youtube.com/watch?v=A1vGIHFyCcQ",
       "Summary": "Transcript unavailable.",
       "Sentiment": "🟣 Unknown",
       "KeyPoints": [],
@@ -101,7 +101,7 @@
         "levels": []
       },
       "TranscriptNote": "",
-      "VideoID": "h9JMRnkdMD4"
+      "VideoID": "A1vGIHFyCcQ"
     },
     {
       "Name": "George Gammon",
