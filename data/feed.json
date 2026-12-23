@@ -1,12 +1,12 @@
 {
-  "last_updated": "2026-12-22T22:54:03.504421+00:00",
+  "last_updated": "2026-12-23T05:38:54.636324+00:00",
   "rows": [
     {
       "Name": "InvestAnswers",
-      "Video Title": "🚨 Congress Slams AI! Citadel Flips Bullish, BTC Bleeds & SPCX Makes History",
-      "Published": "2026-12-22",
-      "URL": "https://www.youtube.com/watch?v=H2ztrbdSB2g",
-      "Summary": "Transcript unavailable.",
+      "Video Title": "Unavailable",
+      "Published": "",
+      "URL": "",
+      "Summary": "Error: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UClgJyzwGs-GyaNxUHcLZrkg",
       "Sentiment": "🟣 Unknown",
       "KeyPoints": [],
       "Entities": {
@@ -16,14 +16,14 @@
         "levels": []
       },
       "TranscriptNote": "",
-      "VideoID": "H2ztrbdSB2g"
+      "VideoID": null
     },
     {
       "Name": "Coin Bureau",
-      "Video Title": "Is crypto actually dead this time?",
-      "Published": "2026-12-22",
-      "URL": "https://www.youtube.com/shorts/_wIlRvDnM-0",
-      "Summary": "Transcript unavailable.",
+      "Video Title": "Unavailable",
+      "Published": "",
+      "URL": "",
+      "Summary": "Error: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCqK_GSMbpiV8spgD3ZGloSw",
       "Sentiment": "🟣 Unknown",
       "KeyPoints": [],
       "Entities": {
@@ -33,14 +33,14 @@
         "levels": []
       },
       "TranscriptNote": "",
-      "VideoID": "_wIlRvDnM-0"
+      "VideoID": null
     },
     {
       "Name": "Mark Moss",
-      "Video Title": "Can Being Right Still Lose You Money?",
-      "Published": "2026-12-22",
-      "URL": "https://www.youtube.com/shorts/O5_m5sfRZpc",
-      "Summary": "Transcript unavailable.",
+      "Video Title": "Unavailable",
+      "Published": "",
+      "URL": "",
+      "Summary": "Error: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UC9ZM3N0ybRtp44-WLqsW3iQ",
       "Sentiment": "🟣 Unknown",
       "KeyPoints": [],
       "Entities": {
@@ -50,14 +50,14 @@
         "levels": []
       },
       "TranscriptNote": "",
-      "VideoID": "O5_m5sfRZpc"
+      "VideoID": null
     },
     {
       "Name": "CTO Larsson",
-      "Video Title": "Welcome to CTO New Office!",
-      "Published": "2026-12-18",
-      "URL": "https://www.youtube.com/watch?v=DTM3sVfITDA",
-      "Summary": "Transcript unavailable.",
+      "Video Title": "Unavailable",
+      "Published": "",
+      "URL": "",
+      "Summary": "Error: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCFU-BE5HRJoudqIz1VDKlhQ",
       "Sentiment": "🟣 Unknown",
       "KeyPoints": [],
       "Entities": {
@@ -67,7 +67,7 @@
         "levels": []
       },
       "TranscriptNote": "",
-      "VideoID": "DTM3sVfITDA"
+      "VideoID": null
     },
     {
       "Name": "Benjamin Cowen",
@@ -88,10 +88,10 @@
     },
     {
       "Name": "Bitcoin Magazine",
-      "Video Title": "Matt Crosby’s Bitcoin 2027 Macro Outlook: New All-Time High on the Horizon",
-      "Published": "2026-12-22",
-      "URL": "https://www.youtube.com/watch?v=DMVCSLZjFzY",
-      "Summary": "Transcript unavailable.",
+      "Video Title": "Unavailable",
+      "Published": "",
+      "URL": "",
+      "Summary": "Error: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCtOV5M-T3GcsJAq8QKaf0lg",
       "Sentiment": "🟣 Unknown",
       "KeyPoints": [],
       "Entities": {
@@ -101,14 +101,14 @@
         "levels": []
       },
       "TranscriptNote": "",
-      "VideoID": "DMVCSLZjFzY"
+      "VideoID": null
     },
     {
       "Name": "George Gammon",
-      "Video Title": "It's Official...A Housing Market Crash Just Started (Here's Why)",
-      "Published": "2026-12-17",
-      "URL": "https://www.youtube.com/watch?v=bHowSPxkmPE",
-      "Summary": "Transcript unavailable.",
+      "Video Title": "Unavailable",
+      "Published": "",
+      "URL": "",
+      "Summary": "Error: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCpvyOqtEc86X8w8_Se0t4-w",
       "Sentiment": "🟣 Unknown",
       "KeyPoints": [],
       "Entities": {
@@ -118,14 +118,14 @@
         "levels": []
       },
       "TranscriptNote": "",
-      "VideoID": "bHowSPxkmPE"
+      "VideoID": null
     },
     {
       "Name": "ArkInvest",
-      "Video Title": "Cathie Wood: \"This Is Shocking\"",
-      "Published": "2026-12-22",
-      "URL": "https://www.youtube.com/shorts/RCkzxZRAnOs",
-      "Summary": "Transcript unavailable.",
+      "Video Title": "Unavailable",
+      "Published": "",
+      "URL": "",
+      "Summary": "Error: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCK-zlnUfoDHzUwXcbddtnkg",
       "Sentiment": "🟣 Unknown",
       "KeyPoints": [],
       "Entities": {
@@ -135,7 +135,7 @@
         "levels": []
       },
       "TranscriptNote": "",
-      "VideoID": "RCkzxZRAnOs"
+      "VideoID": null
     }
   ]
 }
