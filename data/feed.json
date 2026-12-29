@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-28T16:04:38.294527+00:00",
+  "last_updated": "2026-12-29T01:40:48.336366+00:00",
   "rows": [
     {
       "Name": "InvestAnswers",
@@ -20,9 +20,9 @@
     },
     {
       "Name": "Coin Bureau",
-      "Video Title": "Can hackers steal your Bitcoin without hacking your wallet?",
-      "Published": "2026-12-27",
-      "URL": "https://www.youtube.com/shorts/e3yEuPI7mCc",
+      "Video Title": "Can Quantum Computers Break Bitcoin?",
+      "Published": "2026-12-28",
+      "URL": "https://www.youtube.com/shorts/KsJFdWtu0qM",
       "Summary": "Transcript unavailable.",
       "Sentiment": "🟣 Unknown",
       "KeyPoints": [],
@@ -33,7 +33,7 @@
         "levels": []
       },
       "TranscriptNote": "",
-      "VideoID": "e3yEuPI7mCc"
+      "VideoID": "KsJFdWtu0qM"
     },
     {
       "Name": "Mark Moss",
@@ -71,9 +71,9 @@
     },
     {
       "Name": "Benjamin Cowen",
-      "Video Title": "“That leaves room… for an ATH.”",
+      "Video Title": "“The bottom formation process.”",
       "Published": "2026-12-28",
-      "URL": "https://www.youtube.com/shorts/RiqzUhFbVNU",
+      "URL": "https://www.youtube.com/shorts/ae21P6siE-Q",
       "Summary": "Transcript unavailable.",
       "Sentiment": "🟣 Unknown",
       "KeyPoints": [],
@@ -84,13 +84,13 @@
         "levels": []
       },
       "TranscriptNote": "",
-      "VideoID": "RiqzUhFbVNU"
+      "VideoID": "ae21P6siE-Q"
     },
     {
       "Name": "Bitcoin Magazine",
-      "Video Title": "Mark Valek: The Sovereign Debt Crisis Is Just Beginning",
-      "Published": "2026-12-27",
-      "URL": "https://www.youtube.com/watch?v=tuXlWZgm-fA",
+      "Video Title": "Todd Ault: The Quantum Scare Is a “Hit Job” on Bitcoin",
+      "Published": "2026-12-28",
+      "URL": "https://www.youtube.com/watch?v=k5_hAUFc36s",
       "Summary": "Transcript unavailable.",
       "Sentiment": "🟣 Unknown",
       "KeyPoints": [],
@@ -101,7 +101,7 @@
         "levels": []
       },
       "TranscriptNote": "",
-      "VideoID": "tuXlWZgm-fA"
+      "VideoID": "k5_hAUFc36s"
     },
     {
       "Name": "George Gammon",
@@ -122,9 +122,9 @@
     },
     {
       "Name": "ArkInvest",
-      "Video Title": "Don’t Count Out OpenAI In 2027 | The Brainstorm 163",
-      "Published": "2026-12-23",
-      "URL": "https://www.youtube.com/watch?v=JU3QGvDjq2k",
+      "Video Title": "SpaceX (SPCX): ARK's Stock Stories",
+      "Published": "2026-12-28",
+      "URL": "https://www.youtube.com/watch?v=DqFKZ-RNics",
       "Summary": "Transcript unavailable.",
       "Sentiment": "🟣 Unknown",
       "KeyPoints": [],
@@ -135,7 +135,7 @@
         "levels": []
       },
       "TranscriptNote": "",
-      "VideoID": "JU3QGvDjq2k"
+      "VideoID": "DqFKZ-RNics"
     }
   ]
 }
