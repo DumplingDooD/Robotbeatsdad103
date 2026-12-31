@@ -1,12 +1,12 @@
 {
-  "last_updated": "2026-12-30T23:27:59.309240+00:00",
+  "last_updated": "2026-12-31T05:51:39.451354+00:00",
   "rows": [
     {
       "Name": "InvestAnswers",
-      "Video Title": "2027: Engines Are Ignited 🔥 | 22 Predictions That Could Reshape Your Portfolio",
-      "Published": "2026-12-30",
-      "URL": "https://www.youtube.com/watch?v=5H3wA_SP-Bg",
-      "Summary": "Transcript unavailable.",
+      "Video Title": "Unavailable",
+      "Published": "",
+      "URL": "",
+      "Summary": "Error: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UClgJyzwGs-GyaNxUHcLZrkg",
       "Sentiment": "🟣 Unknown",
       "KeyPoints": [],
       "Entities": {
@@ -16,7 +16,7 @@
         "levels": []
       },
       "TranscriptNote": "",
-      "VideoID": "5H3wA_SP-Bg"
+      "VideoID": null
     },
     {
       "Name": "Coin Bureau",
@@ -37,10 +37,10 @@
     },
     {
       "Name": "Mark Moss",
-      "Video Title": "How to Run Your Family's Money Like a Billion-Dollar Company",
-      "Published": "2026-12-29",
-      "URL": "https://www.youtube.com/watch?v=74A0jfcrksc",
-      "Summary": "Transcript unavailable.",
+      "Video Title": "Unavailable",
+      "Published": "",
+      "URL": "",
+      "Summary": "Error: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UC9ZM3N0ybRtp44-WLqsW3iQ",
       "Sentiment": "🟣 Unknown",
       "KeyPoints": [],
       "Entities": {
@@ -50,14 +50,14 @@
         "levels": []
       },
       "TranscriptNote": "",
-      "VideoID": "74A0jfcrksc"
+      "VideoID": null
     },
     {
       "Name": "CTO Larsson",
-      "Video Title": "Welcome to CTO New Office!",
-      "Published": "2026-12-18",
-      "URL": "https://www.youtube.com/watch?v=DTM3sVfITDA",
-      "Summary": "Transcript unavailable.",
+      "Video Title": "Unavailable",
+      "Published": "",
+      "URL": "",
+      "Summary": "Error: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCFU-BE5HRJoudqIz1VDKlhQ",
       "Sentiment": "🟣 Unknown",
       "KeyPoints": [],
       "Entities": {
@@ -67,14 +67,14 @@
         "levels": []
       },
       "TranscriptNote": "",
-      "VideoID": "DTM3sVfITDA"
+      "VideoID": null
     },
     {
       "Name": "Benjamin Cowen",
-      "Video Title": "IntoTheCryptoVerse.com use code: “HOLIDAY”",
-      "Published": "2026-12-29",
-      "URL": "https://www.youtube.com/shorts/_9nIFHvuIIE",
-      "Summary": "Transcript unavailable.",
+      "Video Title": "Unavailable",
+      "Published": "",
+      "URL": "",
+      "Summary": "Error: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCRvqjQPSeaWn-uEx-w0XOIg",
       "Sentiment": "🟣 Unknown",
       "KeyPoints": [],
       "Entities": {
@@ -84,14 +84,14 @@
         "levels": []
       },
       "TranscriptNote": "",
-      "VideoID": "_9nIFHvuIIE"
+      "VideoID": null
     },
     {
       "Name": "Bitcoin Magazine",
-      "Video Title": "Bitcoin's Bear Market: Can 2027 Bring a Recovery? | BMTV Jan. 4, 2027",
-      "Published": "2026-12-30",
-      "URL": "https://www.youtube.com/watch?v=h43wrW5qHeY",
-      "Summary": "Transcript unavailable.",
+      "Video Title": "Unavailable",
+      "Published": "",
+      "URL": "",
+      "Summary": "Error: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCtOV5M-T3GcsJAq8QKaf0lg",
       "Sentiment": "🟣 Unknown",
       "KeyPoints": [],
       "Entities": {
@@ -101,14 +101,14 @@
         "levels": []
       },
       "TranscriptNote": "",
-      "VideoID": "h43wrW5qHeY"
+      "VideoID": null
     },
     {
       "Name": "George Gammon",
-      "Video Title": "BREAKING: Central Banks Are Now SELLING GOLD...Here's Why",
-      "Published": "2026-12-24",
-      "URL": "https://www.youtube.com/watch?v=vwTdm1rqigw",
-      "Summary": "Transcript unavailable.",
+      "Video Title": "Unavailable",
+      "Published": "",
+      "URL": "",
+      "Summary": "Error: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCpvyOqtEc86X8w8_Se0t4-w",
       "Sentiment": "🟣 Unknown",
       "KeyPoints": [],
       "Entities": {
@@ -118,14 +118,14 @@
         "levels": []
       },
       "TranscriptNote": "",
-      "VideoID": "vwTdm1rqigw"
+      "VideoID": null
     },
     {
       "Name": "ArkInvest",
-      "Video Title": "Cathie Wood On What Separates Winners In The AI Era",
-      "Published": "2026-12-30",
-      "URL": "https://www.youtube.com/shorts/K_D8CMNN7Zg",
-      "Summary": "Transcript unavailable.",
+      "Video Title": "Unavailable",
+      "Published": "",
+      "URL": "",
+      "Summary": "Error: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCK-zlnUfoDHzUwXcbddtnkg",
       "Sentiment": "🟣 Unknown",
       "KeyPoints": [],
       "Entities": {
@@ -135,7 +135,7 @@
         "levels": []
       },
       "TranscriptNote": "",
-      "VideoID": "K_D8CMNN7Zg"
+      "VideoID": null
     }
   ]
 }
