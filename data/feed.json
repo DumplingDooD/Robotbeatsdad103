@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-31T23:21:31.894934+00:00",
+  "last_updated": "2027-01-01T06:15:18.020657+00:00",
   "rows": [
     {
       "Name": "InvestAnswers",
@@ -20,10 +20,10 @@
     },
     {
       "Name": "Coin Bureau",
-      "Video Title": "How a Hacker Turned $400K into $87M in 66 Minutes",
-      "Published": "2026-12-31",
-      "URL": "https://www.youtube.com/shorts/_DUBvEBQJS0",
-      "Summary": "Transcript unavailable.",
+      "Video Title": "Unavailable",
+      "Published": "",
+      "URL": "",
+      "Summary": "Error: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCqK_GSMbpiV8spgD3ZGloSw",
       "Sentiment": "🟣 Unknown",
       "KeyPoints": [],
       "Entities": {
@@ -33,14 +33,14 @@
         "levels": []
       },
       "TranscriptNote": "",
-      "VideoID": "_DUBvEBQJS0"
+      "VideoID": null
     },
     {
       "Name": "Mark Moss",
-      "Video Title": "This $150,000 Boat Actually Cost $3 Million",
-      "Published": "2026-12-31",
-      "URL": "https://www.youtube.com/shorts/BgINercKbgY",
-      "Summary": "Transcript unavailable.",
+      "Video Title": "Unavailable",
+      "Published": "",
+      "URL": "",
+      "Summary": "Error: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UC9ZM3N0ybRtp44-WLqsW3iQ",
       "Sentiment": "🟣 Unknown",
       "KeyPoints": [],
       "Entities": {
@@ -50,14 +50,14 @@
         "levels": []
       },
       "TranscriptNote": "",
-      "VideoID": "BgINercKbgY"
+      "VideoID": null
     },
     {
       "Name": "CTO Larsson",
-      "Video Title": "Welcome to CTO New Office!",
-      "Published": "2026-12-18",
-      "URL": "https://www.youtube.com/watch?v=DTM3sVfITDA",
-      "Summary": "Transcript unavailable.",
+      "Video Title": "Unavailable",
+      "Published": "",
+      "URL": "",
+      "Summary": "Error: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCFU-BE5HRJoudqIz1VDKlhQ",
       "Sentiment": "🟣 Unknown",
       "KeyPoints": [],
       "Entities": {
@@ -67,14 +67,14 @@
         "levels": []
       },
       "TranscriptNote": "",
-      "VideoID": "DTM3sVfITDA"
+      "VideoID": null
     },
     {
       "Name": "Benjamin Cowen",
-      "Video Title": "“What if plays out like it always does?”",
-      "Published": "2026-12-31",
-      "URL": "https://www.youtube.com/shorts/uJ1rZjHVu7Q",
-      "Summary": "Transcript unavailable.",
+      "Video Title": "Unavailable",
+      "Published": "",
+      "URL": "",
+      "Summary": "Error: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCRvqjQPSeaWn-uEx-w0XOIg",
       "Sentiment": "🟣 Unknown",
       "KeyPoints": [],
       "Entities": {
@@ -84,14 +84,14 @@
         "levels": []
       },
       "TranscriptNote": "",
-      "VideoID": "uJ1rZjHVu7Q"
+      "VideoID": null
     },
     {
       "Name": "Bitcoin Magazine",
-      "Video Title": "Buy The Fear Surrounding Bitcoin",
-      "Published": "2026-12-31",
-      "URL": "https://www.youtube.com/shorts/prABm19gS4k",
-      "Summary": "Transcript unavailable.",
+      "Video Title": "Unavailable",
+      "Published": "",
+      "URL": "",
+      "Summary": "Error: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCtOV5M-T3GcsJAq8QKaf0lg",
       "Sentiment": "🟣 Unknown",
       "KeyPoints": [],
       "Entities": {
@@ -101,14 +101,14 @@
         "levels": []
       },
       "TranscriptNote": "",
-      "VideoID": "prABm19gS4k"
+      "VideoID": null
     },
     {
       "Name": "George Gammon",
-      "Video Title": "BREAKING: Central Banks Are Now SELLING GOLD...Here's Why",
-      "Published": "2026-12-24",
-      "URL": "https://www.youtube.com/watch?v=vwTdm1rqigw",
-      "Summary": "Transcript unavailable.",
+      "Video Title": "Unavailable",
+      "Published": "",
+      "URL": "",
+      "Summary": "Error: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCpvyOqtEc86X8w8_Se0t4-w",
       "Sentiment": "🟣 Unknown",
       "KeyPoints": [],
       "Entities": {
@@ -118,14 +118,14 @@
         "levels": []
       },
       "TranscriptNote": "",
-      "VideoID": "vwTdm1rqigw"
+      "VideoID": null
     },
     {
       "Name": "ArkInvest",
-      "Video Title": "Cathie Wood’s 2027 Outlook For Growth And Inflation",
-      "Published": "2026-12-31",
-      "URL": "https://www.youtube.com/watch?v=puO3vyB9EWw",
-      "Summary": "Transcript unavailable.",
+      "Video Title": "Unavailable",
+      "Published": "",
+      "URL": "",
+      "Summary": "Error: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCK-zlnUfoDHzUwXcbddtnkg",
       "Sentiment": "🟣 Unknown",
       "KeyPoints": [],
       "Entities": {
@@ -135,7 +135,7 @@
         "levels": []
       },
       "TranscriptNote": "",
-      "VideoID": "puO3vyB9EWw"
+      "VideoID": null
     }
   ]
 }
